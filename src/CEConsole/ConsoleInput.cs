@@ -6,7 +6,8 @@ public static class ConsoleInput
     {
         Console.Write(prompt);
 
-        while (!int.TryParse(Console.ReadLine(), out var result))
+        int result;
+        while (!int.TryParse(Console.ReadLine(), out result))
         {
             Console.WriteLine("Введите корректное целое число.");
             Console.Write(prompt);
