@@ -183,6 +183,6 @@ public class EmployeeTests
         repo.RemoveEmployee(emp, company);
 
         // Assert
-        Assert.NotContains(emp, company.Employees);
+        Assert.DoesNotContain(emp, company.Employees);
     }
 }

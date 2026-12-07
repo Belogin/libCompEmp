@@ -156,7 +156,7 @@ public class CompanyTests
         repo.RemoveCompany(company);
 
         // Assert
-        Assert.NotContains(company, context.Companies);
+        Assert.DoesNotContain(company, context.Companies);
         Assert.Null(emp.Company);
         Assert.Null(repo.GetCompany(company.Id));
     }
